@@ -1,13 +1,9 @@
 {
-    "portalID": "sampo",
+    "portalID": "rocrate",
     "rootUrl": "",
     "perspectives": {
         "searchPerspectives": [
-            "perspective1",
-            "perspective2",
-            "perspective3",
-            "perspective4",
-            "fullTextSearch"
+            "writers"
         ],
         "onlyInstancePages": [
             "manuscripts",
@@ -45,7 +41,7 @@
     },
     "knowledgeGraphMetadataConfig": {
         "showTable": false,
-        "perspective": "perspective1" 
+        "perspective": "perspective1"
     },
     "layoutConfig": {
         "colorPalette": {
