@@ -336,6 +336,38 @@
         }
       }
     },
+    "persons": {
+      "label": "People",
+      "facetResultsType": "person(s)",
+      "shortDescription": "A perspective for browsing and searching people",
+      "longDescription": "",
+      "instancePage": {
+        "label": "People",
+        "description": ""
+      },
+      "properties": {
+        "uri": {
+          "label": "URI",
+          "description": "Uniform Resource Identifier"
+        },
+        "prefLabel": {
+          "label": "Name",
+          "description": "The name of the writer."
+        },
+        "genre": {
+          "label": "Genre",
+          "description": "The genre(s) the author has written."
+        },
+        "occupation": {
+          "label": "Occupation",
+          "description": "The occupation of the writer."
+        },
+        "almaMater": {
+          "label": "Alma mater",
+          "description": "The alma mater of the writer."
+        }
+      }
+    },
     "perspective3": {
       "label": "Perspective 3",
       "facetResultsType": "events",

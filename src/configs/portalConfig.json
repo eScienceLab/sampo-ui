@@ -3,7 +3,9 @@
     "rootUrl": "",
     "perspectives": {
         "searchPerspectives": [
-            "writers"
+            "writers",
+            "perspective2",
+            "persons"
         ],
         "onlyInstancePages": [
             "manuscripts",
